@@ -1,0 +1,188 @@
+/* --- General Styling & Product List Section --- */
+.product-list-section {
+  padding: 40px 0;
+  background-color: #f8f9fa; /* Nền nhẹ nhàng hơn */
+}
+
+.product-list-section h2 {
+  color: #343a40; /* Màu tiêu đề tối hơn */
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+/* ====== GIAO DIỆN CARD SẢN PHẨM KIỂU TGDĐ ====== */
+
+.product-list-section {
+  padding: 40px 0;
+  background-color: #f8f9fa;
+}
+
+.product-list-section h2 {
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+/* === PRODUCT CARD === */
+.product-card-vertical {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+  position: relative;
+  padding: 0;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.product-card-vertical:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* ẢNH SẢN PHẨM */
+.product-img-vertical {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background-color: #f8f9fa;
+  border-bottom: 1px solid #eee;
+  padding: 10px;
+}
+
+/* BADGE */
+.product-card-vertical .badge.bg-danger {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
+.badge-installment {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #e6f0ff;
+  color: #007bff;
+  font-weight: 600;
+  font-size: 0.8rem;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+.product-description-short {
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin: 6px 0 8px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* chỉ hiển thị 2 dòng */
+  -webkit-box-orient: vertical;
+  text-overflow: ellipsis;
+  height: 38px;
+}
+
+/* THÔNG TIN SẢN PHẨM */
+.product-info-vertical {
+  padding: 12px;
+  text-align: left;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title-vertical {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+  line-height: 1.4;
+  margin-bottom: 8px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* GIÁ */
+.price-section-vertical {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.current-price-vertical {
+  color: #dc3545;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.original-price-vertical {
+  color: #999;
+  text-decoration: line-through;
+  font-size: 0.9rem;
+}
+
+/* ƯU ĐÃI / TRẢ GÓP */
+.discount-text-vertical {
+  background-color: #eef9ff;
+  color: #007bff;
+  font-weight: 500;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  padding: 4px 8px;
+  display: inline-block;
+  margin-bottom: 6px;
+}
+
+.installment-info {
+  background: #f5f5f5;
+  color: #444;
+  font-size: 0.85rem;
+  padding: 5px 8px;
+  border-radius: 6px;
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+/* === SAO + YÊU THÍCH === */
+.rating-section {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stars {
+  color: #ffc107;
+  font-size: 1rem;
+}
+
+.wishlist-btn {
+  background: none;
+  border: none;
+  color: #007bff;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.wishlist-btn:hover {
+  color: #dc3545;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .product-img-vertical {
+    height: 180px;
+  }
+}

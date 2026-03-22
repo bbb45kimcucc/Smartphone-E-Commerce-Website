@@ -1,0 +1,8 @@
+package com.example.demoSpringBootJava.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.example.demoSpringBootJava.entity.OrderItem;
+
+public interface OrderItemRepository extends JpaRepository<OrderItem, Long> {
+}
